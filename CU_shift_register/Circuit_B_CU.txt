@@ -1,0 +1,31 @@
+$ 1 0.000005 3.5993318835628396 50 5 43 5e-11
+. -ve\sedge\strigg\sreg 1 8 9 13 Active\sLOW 5 7 2 B0 19 3 0 B1 27 4 0 B2 32 5 0 B3 37 6 0 CLK 42 8 2 Q0 2 3 1 Q1 8 4 1 Q2 12 5 1 Q3 16 6 1 T2 25 1 2 T3 24 2 2 T4 26 3 2 DFlipFlopElm\s1\s2\s3\s4\s5\s6\rDFlipFlopElm\s7\s8\s9\s4\s5\s10\rDFlipFlopElm\s11\s12\s13\s4\s5\s14\rDFlipFlopElm\s15\s16\s17\s4\s5\s18\rMultiplexerElm\s2\s16\s19\s20\s12\s21\s22\s23\s24\s25\s26\s1\rMultiplexerElm\s8\s2\s27\s28\s16\s29\s30\s31\s24\s25\s26\s7\rMultiplexerElm\s12\s8\s32\s33\s2\s34\s35\s36\s24\s25\s26\s11\rMultiplexerElm\s16\s12\s37\s38\s8\s39\s40\s41\s24\s25\s26\s15\rLogicInputElm\s6\rLogicInputElm\s10\rLogicInputElm\s14\rLogicInputElm\s18\rInverterElm\s42\s4\rLogicInputElm\s20\rLogicInputElm\s28\rLogicInputElm\s33\rLogicInputElm\s38\rLogicInputElm\s41\rLogicInputElm\s40\rLogicInputElm\s39\rLogicInputElm\s34\rLogicInputElm\s35\rLogicInputElm\s36\rLogicInputElm\s31\rLogicInputElm\s30\rLogicInputElm\s29\rLogicInputElm\s21\rLogicInputElm\s22\rLogicInputElm\s23 6\\s0\s6\\s0\s6\\s0\s6\\s0\s2048\\s3\s2048\\s3\s2048\\s3\s2048\\s3\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0.5\\s5\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0
+410 400 176 496 208 1 -ve\sedge\strigg\sreg 6\s5 6\s5 6\s5 6\s0 2048\s3 2048\s3 2048\s3 2048\s3 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0.5\s5 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0
+. CU\h7 1 5 7 9 a 20 0 2 b 18 1 2 CLK 2 4 2 RESET 3 6 3 T1 17 0 3 T1\sSET 23 6 2 T2 8 1 3 T3 10 2 3 T4 9 3 3 LogicInputElm\s4\rLogicInputElm\s5\rLogicInputElm\s6\rOrGateElm\s8\s9\s1\s10\s7\rDFlipFlopElm\s12\s9\s14\s2\s3\s4\rDFlipFlopElm\s13\s10\s15\s2\s3\s5\rDFlipFlopElm\s11\s8\s16\s2\s3\s6\rAndGateElm\s17\s18\s20\s12\rAndGateElm\s20\s19\s17\s13\rAndGateElm\s18\s17\s21\s11\rAndGateElm\s17\s19\s21\s1\rInverterElm\s20\s21\rInverterElm\s18\s19\rDFlipFlopElm\s7\s17\s22\s2\s3\s23 0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s0\\sfalse\\s5\\s0\s0\\s4\\s0\\s5\s6\\s0\s6\\s0\s6\\s0\s0\\s3\\s0\\s5\s0\\s3\\s0\\s5\s0\\s3\\s0\\s5\s0\\s3\\s0\\s5\s0\\s0.5\\s5\s0\\s0.5\\s5\s6\\s0
+410 32 176 144 240 1 CU\h7 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s0\sfalse\s5\s0 0\s4\s0\s5 6\s0 6\s0 6\s0 0\s3\s5\s5 0\s3\s0\s5 0\s3\s0\s5 0\s3\s0\s5 0\s0.5\s5 0\s0.5\s5 6\s5
+w 224 208 400 208 0
+w 224 240 400 240 0
+w 224 272 400 272 0
+L 224 368 256 368 0 0 false 5 0
+L 400 400 368 400 0 0 false 5 0
+L 528 144 528 112 0 1 false 5 0
+L 560 144 560 112 0 1 false 5 0
+L 592 144 592 112 0 1 false 5 0
+L 624 144 624 112 0 0 false 5 0
+L 32 176 0 176 0 1 false 5 0
+L 32 208 0 208 0 1 false 5 0
+L 32 368 0 368 0 0 false 5 0
+R -112 304 -160 304 1 2 100 2.5 2.5 0 0.5
+w -112 304 32 304 0
+w -112 432 400 432 0
+w -112 432 -112 304 0
+M 528 464 528 496 0 2.5
+M 560 464 560 496 0 2.5
+M 592 464 592 496 0 2.5
+M 624 464 624 496 0 2.5
+x 3 47 188 50 4 24 T1\s:\sNo\soperation
+x 1 80 101 83 4 24 T2\s:\sZ<-X
+x 293 48 603 51 4 24 T3\s:\s1\sbit\sright\sshift\sthen\sZ<-X
+x 292 77 602 80 4 24 T4\s:\s2\sbit\sright\sshift\sthen\sZ<-X
+x 452 121 468 124 4 24 X
+x 394 503 504 506 4 24 Register\sZ
